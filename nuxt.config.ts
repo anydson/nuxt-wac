@@ -34,6 +34,27 @@ export default defineNuxtConfig({
       link: [
           { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
       ],
+      script: [
+        { innerHTML: `/** Google统计 AND 百度统计 AND Microsoft Clarity **/
+        window.dataLayer = window.dataLayer || [];
+        var _hmt = _hmt || [];
+        (function () {
+            var hm = document.createElement("script");
+            hm.src = "//hm.baidu.com/hm.js?8256d4dba8b2d771ee7b8fbab3a6df7d";
+            var gl = document.createElement("script");
+            gl.src = "//www.googletagmanager.com/gtag/js?id=G-MJ875WYP0C";
+            var s = document.getElementsByTagName("script")[0];
+            s.parentNode.insertBefore(hm, s);
+            s.parentNode.insertBefore(gl, s);
+            dataLayer.push('js', new Date());
+            dataLayer.push('config', 'G-MJ875WYP0C');
+        })();
+        (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i+"?ref=bwt";
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "kscdqn6f2x");`}
+      ]
     },
   },
 })
