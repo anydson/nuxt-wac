@@ -1,0 +1,20 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "nuxt-wac",
+  // 必须与 Cloudflare 上的 Worker 名一致
+  "main": ".output/server/index.mjs",
+  // Workers 服务端入口
+  "compatibility_date": "2026-12-01",
+  // 建议设在当前日期附近
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  // 2026-08-04 及以后的日期已默认开启，可保留
+  "assets": {
+    "directory": ".output/public"
+    // 前端静态资源目录
+  },
+  "observability": {
+    "enabled": true
+  }
+}
