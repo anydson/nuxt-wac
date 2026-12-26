@@ -2,19 +2,27 @@
 
 // const logoSrc = import('~/assets/images/logo.png');
 // const logoUrl = (await logoSrc).default
+import { computed, ref } from 'vue'
+import zhCn from 'element-plus/es/locale/lang/zh-cn'
+import en from 'element-plus/es/locale/lang/en'
 import AppHeader from "~/components/AppHeader.vue"
 import AppFooter from "~/components/AppFooter.vue"
+
+const language = ref('zh-cn')
+const locale = computed(() => (language.value === 'zh-cn' ? zhCn : en))
 </script>
 
 <template>
   <div class="common-layout">
-    <el-container>
-      <AppHeader/>
-      <el-main>
-        <slot/>
-      </el-main>
-      <AppFooter/>
-    </el-container>
+    <el-config-provider :locale="locale">
+      <el-container>
+        <AppHeader/>
+        <el-main>
+          <slot/>
+        </el-main>
+        <AppFooter/>
+      </el-container>
+    </el-config-provider>
   </div>
 </template>
 

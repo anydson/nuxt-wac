@@ -66,6 +66,17 @@ const propsGames: GamesPros[] = [
     gameImgUrl: "/img/games/genshin_impact.webp",
   }
 ]
+const siteConfig = useSiteConfig()
+
+useHead({
+  titleTemplate: `%s - ${siteConfig.name}`,
+  title: '首页',
+  meta: [
+    { name: 'description', content: `Welcome to ${siteConfig.name}` },
+    { property: 'og:title', content: `首页 | ${siteConfig.name}` },
+    { property: 'og:description', content: `Welcome to ${siteConfig.name}` }
+  ]
+})
 </script>
 
 <template>

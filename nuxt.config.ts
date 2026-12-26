@@ -8,7 +8,20 @@ export default defineNuxtConfig({
   nitro: {
     preset: 'cloudflare_module'
   },
-  modules: ['@element-plus/nuxt'],
+  modules: [
+    '@element-plus/nuxt',
+    '@nuxtjs/i18n',
+    '@nuxtjs/seo'
+  ],
+  i18n: {
+    locales: [
+      { code: 'en', language: 'en-US', name: 'English', file: 'en.json' },
+      { code: 'zh', language: 'zh-CN', name: '简体中文', file: 'zh.json' }
+    ],
+    langDir: '../app/locales/',
+    defaultLocale: 'zh',
+    strategy: 'prefix_except_default'
+  },
   css: [
     '~/assets/scss/common.scss'
   ],
@@ -26,14 +39,14 @@ export default defineNuxtConfig({
     importStyle: 'scss',
     themes: ['dark'],
   },
+  site: {
+    name: '凡品【FanPin】',
+  },
   app: {
     head: {
-      charset: 'utf-8',
+      title: '凡品【FanPin】',
+      charset: 'utf-16',
       viewport: 'width=device-width, initial-scale=1, maximum-scale=1',
-      title: '凡品【FanPin】', // default fallback title
-      htmlAttrs: {
-        lang: 'en',
-      },
       link: [
           { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
       ],
