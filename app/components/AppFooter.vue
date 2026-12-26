@@ -33,7 +33,7 @@ const browserTip: string = "建议您使用Edge 85+、Chrome 85+、Firefox 79+�
     </el-row>
     <el-row>
       <el-col>
-        <el-link v-for="item in urlPros" :href="item.url" :underline="false" target="_blank">
+        <el-link v-for="item in urlPros" :href="item.url" underline="never" target="_blank">
           {{ item.str }}
         </el-link>
       </el-col>
