@@ -3,7 +3,7 @@
     "menus": {
       "home": "Home",
       "product": {
-        "index": "产品",
+        "index": "Product",
         "voucher": "Voucher System",
         "goods": "Product Management"
       },
