@@ -1,46 +1,31 @@
 <script setup lang="ts">
-interface PropsUrl {
-  url: string;
-  str: string;
-}
-
 const policeNo: string = "50010302505180"
 const currentYear: number = new Date().getFullYear()
-const copyright: string = `Copyright &copy; ${currentYear} FanPin.`
-const urlPros: PropsUrl[] = [
-  {
-    url: "//beian.miit.gov.cn",
-    str: "渝ICP备2021007274号-1"
-  },
-  {
-    url: `//www.beian.gov.cn/portal/registerSystemInfo?recordcode=${policeNo}`,
-    str: `渝公网安备${policeNo}号`
-  },
-  {
-    url: "//www.12377.cn",
-    str: "违法和不良信息举报中心"
-  }
-]
-const browserTip: string = "建议您使用Edge 85+、Chrome 85+、Firefox 79+、Safari 14.1+、360极速模式等主流浏览器浏览本网站"
 </script>
 
 <template>
   <el-footer>
     <el-row>
       <el-col>
-        <span v-html="copyright"/>
+        <span v-html="$t('footer.copyright', { currentYear })"/>
       </el-col>
     </el-row>
     <el-row>
       <el-col>
-        <el-link v-for="item in urlPros" :href="item.url" underline="never" target="_blank">
-          {{ item.str }}
+        <el-link href="https://beian.miit.gov.cn" underline="never" target="_blank">
+          {{ $t("footer.icp_filing_no") }}
+        </el-link>
+        <el-link :href="`https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=${policeNo}`" underline="never" target="_blank">
+          {{ $t("footer.public_security_record_no") }}
+        </el-link>
+        <el-link href="https://www.12377.cn" underline="never" target="_blank">
+          {{ $t("footer.illegal_unhealthy_information") }}
         </el-link>
       </el-col>
     </el-row>
     <el-row>
       <el-col>
-        <span>{{ browserTip }}</span>
+        <span>{{ $t('footer.browserTip') }}</span>
       </el-col>
     </el-row>
   </el-footer>

@@ -1,3 +1,20 @@
 {
-  "welcome": "Welcome"
+  "header": {
+    "menus": {
+      "home": "Home",
+      "product": {
+        "index": "产品",
+        "voucher": "Voucher System",
+        "goods": "Product Management"
+      },
+      "about": "About"
+    }
+  },
+  "footer": {
+    "copyright": "Copyright &copy; {currentYear} WoAi Crescent Cloud.",
+    "browserTip": "We recommend that you use mainstream browsers such as Edge 85+, Chrome 85+, Firefox 79+, Safari 14.1+, and 360 Speed Mode to browse this website",
+    "icp_filing_no": "Chongqing ICP Filing No. 2021007274-1",
+    "public_security_record_no": "Chongqing Public Security Record No. 50010302505180",
+    "illegal_unhealthy_information": "Illegal and Unhealthy Information Reporting Center"
+  }
 }

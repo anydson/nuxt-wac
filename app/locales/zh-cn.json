@@ -1,0 +1,20 @@
+{
+  "header": {
+    "menus": {
+      "home": "首页",
+      "product": {
+        "index": "产品",
+        "voucher": "票据系统",
+        "goods": "商品管理"
+      },
+      "about": "关于"
+    }
+  },
+  "footer": {
+    "copyright": "版权 &copy; {currentYear} 我爱新月云.",
+    "browserTip": "建议您使用Edge 85+、Chrome 85+、Firefox 79+、Safari 14.1+、360极速模式等主流浏览器浏览本网站",
+    "icp_filing_no": "渝ICP备2021007274号-1",
+    "public_security_record_no": "渝公网安备50010302505180号",
+    "illegal_unhealthy_information": "违法和不良信息举报中心"
+  }
+}

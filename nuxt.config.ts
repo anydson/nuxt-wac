@@ -16,10 +16,10 @@ export default defineNuxtConfig({
   i18n: {
     locales: [
       { code: 'en', language: 'en-US', name: 'English', file: 'en.json' },
-      { code: 'zh', language: 'zh-CN', name: '简体中文', file: 'zh.json' }
+      { code: 'zh-cn', language: 'zh-CN', name: '简体中文', file: 'zh-cn.json' }
     ],
     langDir: '../app/locales/',
-    defaultLocale: 'zh',
+    defaultLocale: 'zh-cn',
     strategy: 'prefix_except_default'
   },
   css: [

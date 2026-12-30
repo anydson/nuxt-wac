@@ -22,8 +22,13 @@
           :ellipsis="false"
           :router="true"
       >
-        <el-menu-item index="/">首页</el-menu-item>
-        <el-menu-item index="/about">关于</el-menu-item>
+        <el-menu-item index="/">{{ $t('header.menus.home')}}</el-menu-item>
+        <el-sub-menu index="/products">
+          <template #title>{{ $t('header.menus.product.index')}}</template>
+          <el-menu-item index="/products/voucher">{{ $t('header.menus.product.voucher')}}</el-menu-item>
+          <el-menu-item index="/products/goods">{{ $t('header.menus.product.goods')}}</el-menu-item>
+        </el-sub-menu>
+        <el-menu-item index="/about">{{ $t('header.menus.about')}}</el-menu-item>
       </el-menu>
     </div>
     <div class="header-right"></div>

@@ -1,20 +1,17 @@
 <script setup lang="ts">
-
-// const logoSrc = import('~/assets/images/logo.png');
-// const logoUrl = (await logoSrc).default
-import { computed, ref } from 'vue'
+import {computed} from 'vue'
 import zhCn from 'element-plus/es/locale/lang/zh-cn'
 import en from 'element-plus/es/locale/lang/en'
 import AppHeader from "~/components/AppHeader.vue"
 import AppFooter from "~/components/AppFooter.vue"
 
-const language = ref('zh-cn')
-const locale = computed(() => (language.value === 'zh-cn' ? zhCn : en))
+const {locale} = useI18n()
+const eleLocale = computed(() => (locale.value === 'zh-cn' ? zhCn : en))
 </script>
 
 <template>
   <div class="common-layout">
-    <el-config-provider :locale="locale">
+    <el-config-provider :locale="eleLocale">
       <el-container>
         <AppHeader/>
         <el-main>
