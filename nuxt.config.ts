@@ -15,12 +15,18 @@ export default defineNuxtConfig({
   ],
   i18n: {
     locales: [
-      { code: 'en', language: 'en-US', name: 'English', file: 'en.json' },
+      { code: 'en', language: 'en-US', name: 'English', file: 'en-US.json' },
       { code: 'zh-cn', language: 'zh-CN', name: '简体中文', file: 'zh-cn.json' }
     ],
     langDir: '../app/locales/',
     defaultLocale: 'zh-cn',
-    strategy: 'prefix_except_default'
+    strategy: 'prefix_except_default',
+    detectBrowserLanguage: {
+      useCookie: true,
+      cookieKey: 'i18n_redirected',
+      redirectOn: 'root',
+      fallbackLocale: 'zh-cn'
+    }
   },
   css: [
     '~/assets/scss/common.scss'
@@ -40,15 +46,15 @@ export default defineNuxtConfig({
     themes: ['dark'],
   },
   site: {
-    name: '凡品【FanPin】',
+    name: '凡品FanPin【新月云】',
   },
   app: {
     head: {
-      title: '凡品【FanPin】',
       charset: 'utf-16',
       viewport: 'width=device-width, initial-scale=1, maximum-scale=1',
       link: [
           { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
+          { rel: 'stylesheet', href: 'https://at.alicdn.com/t/c/font_732816_mq9sfpips4f.css' },
       ],
       script: [
         { innerHTML: `/** Google统计 AND 百度统计 AND Microsoft Clarity **/
@@ -56,9 +62,9 @@ export default defineNuxtConfig({
         var _hmt = _hmt || [];
         (function () {
             var hm = document.createElement("script");
-            hm.src = "//hm.baidu.com/hm.js?8256d4dba8b2d771ee7b8fbab3a6df7d";
+            hm.src = "https://hm.baidu.com/hm.js?8256d4dba8b2d771ee7b8fbab3a6df7d";
             var gl = document.createElement("script");
-            gl.src = "//www.googletagmanager.com/gtag/js?id=G-MJ875WYP0C";
+            gl.src = "https://www.googletagmanager.com/gtag/js?id=G-MJ875WYP0C";
             var s = document.getElementsByTagName("script")[0];
             s.parentNode.insertBefore(hm, s);
             s.parentNode.insertBefore(gl, s);
