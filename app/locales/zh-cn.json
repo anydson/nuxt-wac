@@ -16,5 +16,10 @@
     "icp_filing_no": "渝ICP备2021007274号-1",
     "public_security_record_no": "渝公网安备50010302505180号",
     "illegal_unhealthy_information": "违法和不良信息举报中心"
+  },
+  "error404": {
+    "pageH1": "页面未找到",
+    "pageMessage": "抱歉，你所需要页面未找到",
+    "pageBtnText": "返回首页"
   }
 }

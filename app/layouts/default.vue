@@ -10,44 +10,55 @@ const eleLocale = computed(() => (locale.value === 'zh-cn' ? zhCn : en))
 </script>
 
 <template>
-  <div class="common-layout">
-    <el-config-provider :locale="eleLocale">
-      <el-container>
+  <el-config-provider :locale="eleLocale">
+    <el-container>
+      <el-header>
         <AppHeader/>
-        <el-main>
-          <slot/>
-        </el-main>
+      </el-header>
+      <el-main>
+        <slot/>
+      </el-main>
+      <el-footer>
         <AppFooter/>
-      </el-container>
-    </el-config-provider>
-  </div>
+      </el-footer>
+    </el-container>
+  </el-config-provider>
 </template>
 
 <style scoped lang="scss">
-.common-layout {
-  .el-container {
-    flex-direction: column;
-    height: 100%;
-    width: 100%;
-    background-color: #000000;
-    background-image: url("/img/app_bg.webp");
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    background-size: 100%;
-    background-position: bottom;
+.el-container {
+  background-color: #000000;
+  background-image: url("/img/app_bg.webp");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: 100%;
+  background-position: bottom;
 
-    .el-main {
-      margin: auto;
-      padding: 0 0 20rem 0;
-      width: 80vw;
-      max-width: 80vw;
-      min-width: 64rem;
-      min-height: calc(100vh - 17.5rem);
-      height: 100%;
-      background: rgba(255, 255, 255, 0.75) url('/img/bg_rw.webp') no-repeat right bottom;
-      background-size: 50% auto;
-      border-radius: 0 0 1rem 1rem;
-    }
+  .el-header {
+    width: 100%;
+    min-height: 5rem;
+    height: 5rem;
+  }
+
+  .el-main {
+    margin: auto;
+    padding: 0 0 20rem 0;
+    width: 80vw;
+    max-width: 80vw;
+    min-width: 64rem;
+    min-height: calc(100vh - 17.5rem);
+    height: 100%;
+    background: rgba(255, 255, 255, 0.75) url('/img/bg_rw.webp') no-repeat right bottom;
+    background-size: 50% auto;
+    border-radius: 0 0 1rem 1rem;
+  }
+
+  .el-footer {
+    height: auto;
+    min-height: 12.5rem;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
   }
 }
 </style>

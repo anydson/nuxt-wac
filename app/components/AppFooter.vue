@@ -4,7 +4,7 @@ const currentYear: number = new Date().getFullYear()
 </script>
 
 <template>
-  <el-footer>
+  <div class="app-footer">
     <el-row>
       <el-col>
         <span v-html="$t('footer.copyright', { currentYear })"/>
@@ -28,18 +28,14 @@ const currentYear: number = new Date().getFullYear()
         <span>{{ $t('footer.browserTip') }}</span>
       </el-col>
     </el-row>
-  </el-footer>
+  </div>
 </template>
 
 <style scoped lang="scss">
 $color-white: #ffffff;
 
-.el-footer {
-  margin: auto;
-  width: 80vw;
-  max-width: 80vw;
-  min-width: 64rem;
-  min-height: 12.5rem;
+.app-footer {
+  height: 100%;
   font-size: 0.875rem;
   font-weight: 500;
   line-height: 1.5rem;

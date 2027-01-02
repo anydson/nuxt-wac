@@ -16,5 +16,10 @@
     "icp_filing_no": "Chongqing ICP Filing No. 2021007274-1",
     "public_security_record_no": "Chongqing Public Security Record No. 50010302505180",
     "illegal_unhealthy_information": "Illegal and Unhealthy Information Reporting Center"
+  },
+  "error404": {
+    "pageH1": "Page Not Found",
+    "pageMessage": "Sorry, the page you are looking for does not exist.",
+    "pageBtnText": "Go back to homepage"
   }
 }

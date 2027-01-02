@@ -10,18 +10,28 @@ useHead({
     { name: 'robots', content: 'noindex' }
   ]
 })
+
+definePageMeta({
+  layout: false,
+})
 </script>
 
 <template>
   <div class="app-404">
-    <h1>404 - Page Not Found</h1>
-    <p>Sorry, the page you are looking for does not exist.</p>
-    <NuxtLink to="/">Go back to homepage</NuxtLink>
+    <h1>404 - {{ $t('error404.pageH1') }}</h1>
+    <p>{{ $t('error404.pageMessage') }}</p>
+    <NuxtLink to="/">{{ $t('error404.pageBtnText') }}</NuxtLink>
   </div>
 </template>
 
 <style scoped lang="scss">
 .app-404 {
-  padding: 1.25rem;
+  width: 100%;
+  min-height: 100vh;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 </style>

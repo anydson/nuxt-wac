@@ -9,7 +9,7 @@ const availableLocales = computed(() => {
 </script>
 
 <template>
-  <el-header>
+  <div class="app-header">
     <div class="header-left">
       <el-image src="/logo.png" class="app-logo">
         <template #placeholder>
@@ -66,19 +66,17 @@ const availableLocales = computed(() => {
         </template>
       </el-dropdown>
     </div>
-  </el-header>
+  </div>
 </template>
 
 <style scoped lang="scss">
 $color-white: #ffffff;
 
-.el-header {
-  display: flex;
-  flex-direction: row;
+.app-header {
+  display: inline-flex;
   align-items: center;
   width: 100%;
-  min-height: 5rem;
-  height: 5rem;
+  height: 100%;
   color: $color-white;
   background-color: black;
   border-bottom: 1px solid #3B2B42;
